@@ -72,8 +72,6 @@ My focus is on **automation**, **software development** and **AI/ML**. I build w
 
 </div>
 
-> 💡 *Remove any icon you don't actually use — keep this section honest and it will stand out more.*
-
 ---
 
 ## 🚀 Featured Projects
@@ -144,8 +142,6 @@ Team / organization project built with **JavaScript**, showing collaboration on 
 </td>
   </tr>
 </table>
-
-> ✏️ *Tip: replace each short description with one line about what **you** built and the problem it solves. Add live demo links like `[🌐 Live Demo](...)` where you have them.*
 
 ---
 
